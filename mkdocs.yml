@@ -1,0 +1,61 @@
+site_name: ThinkAds
+site_url: https://SEU-USUARIO.github.io/GCES-ThinkAds-Relatorios/
+repo_url: https://github.com/SEU-USUARIO/GCES-ThinkAds-Relatorios
+docs_dir: docs
+
+theme:
+  name: material
+  language: pt-BR
+  features:
+    - navigation.expand
+    - navigation.tabs
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: teal
+      accent: orange
+      toggle:
+        icon: material/weather-night
+        name: Modo escuro
+    - scheme: slate
+      primary: teal
+      accent: orange
+      toggle:
+        icon: material/weather-sunny
+        name: Modo claro
+
+plugins:
+  - search:
+      lang: pt
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Geral:
+    - Sprint 0: geral/sprint0.md
+    - Sprint 1: geral/sprint1.md
+    - Sprint 2: geral/sprint2.md
+    - Sprint 3: geral/sprint3.md
+    - Sprint 4: geral/sprint4.md
+    - Sprint 5: geral/sprint5.md
+    - Sprint 6: geral/sprint6.md
+  - Contribuicoes Individuais:
+    - Visao Geral: contribuicoes_individuais/index.md
+    - Template de Membro: contribuicoes_individuais/membro-template/diario-de-bordo.md
+  - Materiais:
+    - Template do Diario de Bordo: materiais/template-diario-de-bordo.md
+    - Template do Relatorio: materiais/template-relatorio.md
+    - Como Abrir uma PR: materiais/como-abrir-pr.md
+    - Regras para PRs: materiais/regras-para-pr.md
+    - Problemas Comuns no Ambiente: materiais/problemas-ambiente.md
